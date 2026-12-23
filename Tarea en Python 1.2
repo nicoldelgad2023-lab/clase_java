@@ -1,0 +1,30 @@
+while True:
+    print("--------------------- Total de Compra -------------------")
+
+    cantidad_de_producto = int(input("Ingrese la cantidad de productos: "))
+
+    subtotal = 0
+
+    for i in range(cantidad_de_producto):
+        precio = float(input(f"Ingrese el precio del producto {i + 1}: $"))
+        subtotal = subtotal + precio
+
+    if subtotal >= 50:
+        descuento = subtotal * 0.10
+    else:
+        descuento = 0
+
+    total = subtotal - descuento
+
+    print("---------------------- Cierre ----------------------------")
+    print("-------------- Total de la Compra -------------------")
+    print("Subtotal:", subtotal)
+    print("Descuento:", descuento)
+    print("Total a pagar es:", total)
+
+    respuesta = input("¿Desea registrar otra compra? (si/no): ").lower()
+
+    if respuesta != "si":
+        break
+
+print("COMPRA FINALIZADA, ¡GRACIAS!")
