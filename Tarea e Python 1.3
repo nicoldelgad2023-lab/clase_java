@@ -1,0 +1,35 @@
+productos = ["Pan", "Leche", "Huevos"]
+
+while True:
+
+    print("------------- MENÚ DE LA TIENDA -----------")
+    print("1. Mostrar productos")
+    print("2. Buscar un producto")
+    print("3. Salir")
+
+    opcion = int(input(" Seleccione una opción: "))
+
+    match opcion:
+
+        case 1:
+            print("--- PRODUCTOS DISPONIBLES ---")
+
+            for producto in productos:
+                print(producto)
+
+        case 2:
+            buscar = input(" Ingrese el producto que desea buscar: ").capitalize()
+
+            if buscar in productos:
+                print( "{buscar} está disponible.")
+            else:
+                print( "{buscar} no está disponible.")
+
+        case 3:
+            print(" Saliendo del menú...")
+            break
+
+        case _:
+            print(" Opción inválida.")
+
+print("Gracias por visitar nuestra tienda.")
